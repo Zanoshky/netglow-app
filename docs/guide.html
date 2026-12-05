@@ -65,9 +65,9 @@
 <div class="pair"><figure><div class="phone"><img src="img/device.webp" width="540" height="1200" loading="lazy" alt="A device page named Front door camera: a card saying Reolink Video Doorbell WiFi, Camera, Online now, keys Rename, Open web page, Ping and Ports, then a card that says This is a camera and why, and What it is."></div><figcaption>The page of one device.</figcaption></figure></div>
 <dl class="keys">
 <dt>The top</dt><dd>Its maker and model, what kind of device it is, and whether it is online and since when, next to a large icon for its kind.</dd>
-<dt>Rename</dt><dd>Give it your own name. Leave it empty to give back its own name.</dd>
-<dt>Open web page</dt><dd>Shown when the device has a web page port open.</dd>
-<dt>Ping, Ports</dt><dd>Start the Ping or Port check tool on this device.</dd>
+<dt>The order of the page</dt><dd>The device card, then <code>What it is</code>, then <code>Whose is it?</code>, then a card with <code>Same as another device?</code>, <code>Remove it from my Wi-Fi</code> and <code>Forget this device</code>, then a <code>Tools</code> card, then <code>What it says about itself</code>, open ports, the last 14 days, names and comes and goes.</dd>
+<dt>Whose is it?</dt><dd>Every device has one answer: a person, <code>The home</code>, <code>Just mine</code> or <code>Not sorted yet</code>. The page shows it as a card, and tapping the card opens a picker. A person counts for who is home and gets no new device alert. <code>Just mine</code> is known to you, gets no new device alert, and you are warned if its hardware address changes. <code>Not sorted yet</code> means you are told when it comes back as a new device. Things that stay on, such as a router, cameras, a printer, TV boxes and a NAS, are put in <code>The home</code> by Netglow and marked <code>Sorted by Netglow</code> until you choose. See <a href="#whose">Whose is it?</a>.</dd>
+<dt>Tools</dt><dd>One card with <code>Rename</code>, <code>Open web page</code> (only when the device has a web page port open), <code>Ping</code>, <code>Ports</code> and <code>Wake on LAN</code>. Rename gives it your own name; leave it empty to give back its own name. Ping and Ports start those tools on this device.</dd>
 <dt>What it says about itself</dt><dd>Address, name on the network, maker and model, found by, hardware address and first seen. Since Android 10 apps cannot read the hardware address of other devices. Shizuku mode (Pro) shows it. A hardware address marked <code>(from its IPv6 address)</code> was read from an IPv6 address that carries it, free. A private address is one the device made up for this network.</dd>
 <dt>IPv6 address, Name in its certificate</dt><dd>The device's IPv6 address, and the name it puts in its secure page certificate (NAS, routers, printers). <code>IPv6 address (through Shizuku)</code> comes from the phone's IPv6 neighbour table (Pro).</dd>
 <dt>Answers</dt><dd><code>Only at the hardware level</code>: the device ignores ping and keeps every port shut, but it is on the Wi-Fi. Seen through Shizuku (Pro). The Home screen counts these devices.</dd>
@@ -79,12 +79,20 @@
 <dt>Online, last 14 days</dt><dd>On which days it was seen.</dd>
 <dt>Names</dt><dd>Every rename you made, with the time. All of it is saved in devices.json.</dd>
 <dt>Comes and goes</dt><dd>When it joined and left, from the timeline.</dd>
-<dt>Wake on LAN</dt><dd>Turns on a computer. It needs the hardware address, typed once.</dd>
-<dt>Known device</dt><dd>Switch it on and there is no alert when it comes back.</dd>
+<dt>Wake on LAN</dt><dd>In the Tools card. Turns on a computer. It needs the hardware address, typed once.</dd>
 <dt>Remove it from my Wi-Fi</dt><dd>A phone cannot push another device off a Wi-Fi, only the router can. Netglow says how: change the Wi-Fi password in the router, or block the device in the router's list of connected devices.</dd>
 <dt>Forget this device</dt><dd>Its names and history are removed from Netglow and from the names file. If it answers a scan again it comes back as new.</dd>
 </dl>
 <p>A device that joined after the first scan shows <code>New on this network</code> with <code>It is mine</code> and <code>Not mine?</code>.</p>
+<h3 id="whose">Whose is it?</h3>
+<p>One question for every device, with four answers:</p>
+<dl class="keys">
+<dt>A person</dt><dd>Counts for who is home. No new device alert.</dd>
+<dt>The home</dt><dd>Always on, belongs to the home. You are told only about real changes: offline for 45 minutes (3 missed scans), a new address, a new hardware address, a new name. A router or camera that skips a ping no longer fills the journal with left and joined every few minutes, and a device that switches between its own names no longer fills it either.</dd>
+<dt>Just mine</dt><dd>Known to you. No new device alert. Warned if its hardware address changes.</dd>
+<dt>Not sorted yet</dt><dd>You are told when it comes back as a new device.</dd>
+</dl>
+<p>A card says how many devices are not sorted yet. Tap <code>Sort them</code> to walk through every unsorted device with one tap each; <code>Skip</code> leaves one for later, and a last page says what you sorted. Always-on kinds (router, cameras, printer, TV boxes, NAS and similar) are put in <code>The home</code> by Netglow and marked <code>Sorted by Netglow</code>. Tap to change.</p>
 
 </section>
 <section class="tile" id="names" aria-labelledby="names-h"><div class="title" aria-hidden="true">05</div><h2 id="names-h">Names and the names file</h2>
