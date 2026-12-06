@@ -28,6 +28,12 @@
 <div class="tiles"><section class="tile" id="setup" aria-labelledby="setup-h"><div class="title" aria-hidden="true">recipe</div><h2 id="setup-h">Finish the setup</h2>
 <ol class="steps"><li>On <code>Home</code>, tap the <code>Finish setup</code> card.</li><li>Work down the <code>Setup guide</code>. Each step has a live mark: <code>done</code>, <code>next</code>, <code>to do</code> or <code>needs attention</code>.</li><li>Tap the key on the step that is <code>next</code>, for example <code>Show the Wi-Fi name</code> or <code>Allow alerts</code>.</li><li>When every step is done the card says <code>All set</code>.</li></ol>
 </section>
+<section class="tile" id="pair" aria-labelledby="pair-h"><div class="title" aria-hidden="true">recipe</div><h2 id="pair-h">Pair on this phone, Android 12 and up (Pro)</h2>
+<ol class="steps"><li>Open <code>Settings</code>, then <code>Power mode</code>, and under <code>How to connect</code> pick <code>Pair on this phone</code>. Allow notifications if Netglow asks.</li><li>Turn on <code>Developer options</code> and join a Wi-Fi. Both steps tick themselves.</li><li>Tap <code>Open Wireless debugging</code>, then <code>Pair device with pairing code</code>.</li><li>Type the six digits into the box in Netglow's notification. The step <code>Type the pairing code</code> ticks.</li><li>The last step says <code>Connected</code>. If Android asks once to allow wireless debugging on a new network, tick <code>Always allow</code>.</li></ol>
+</section>
+<section class="tile" id="pair10" aria-labelledby="pair10-h"><div class="title" aria-hidden="true">recipe</div><h2 id="pair10-h">Connect on Android 10 and 11 (Pro)</h2>
+<ol class="steps"><li>Open <code>Settings</code>, then <code>Power mode</code>, and pick <code>Pair on this phone</code>. Turn on USB debugging in Developer options.</li><li>Plug the phone into a computer and run <code>adb tcpip 5555</code>. Do it once after each restart.</li><li>Allow USB debugging on the phone, tick <code>Always allow</code> and tap <code>Allow</code>.</li><li>The last step says <code>Connected</code>, within seconds.</li></ol>
+</section>
 <section class="tile" id="power" aria-labelledby="power-h"><div class="title" aria-hidden="true">recipe</div><h2 id="power-h">Set up Shizuku with the Power ups guide (Pro)</h2>
 <ol class="steps"><li>Open the <code>Setup guide</code> and tap <code>Power ups for Pro</code>, or answer <code>Start the guide</code> when Netglow offers it.</li><li><code>Get Shizuku</code> and install it.</li><li><code>Start Shizuku</code> with Wireless debugging. Android stops it at every restart.</li><li><code>Allow Netglow</code> in Shizuku's own prompt. The steps turn <code>done</code>.</li></ol>
 </section>
@@ -110,7 +116,7 @@
     <li><a href="https://github.com/Zanoshky/netglow-app/issues">Issues</a></li>
     <li><a href="https://github.com/Zanoshky/netglow-app/blob/main/LICENSE">License</a></li>
   </ul>
-  <p>This guide is for Netglow 1.82. Guide text and images are shared under CC BY 4.0. The Netglow app itself is proprietary. Made by Marko Zanoski.</p>
+  <p>This guide is for Netglow 2.7. Guide text and images are shared under CC BY 4.0. The Netglow app itself is proprietary. Made by Marko Zanoski.</p>
   </div>
 </footer>
 </div>
