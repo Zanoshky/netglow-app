@@ -55,8 +55,11 @@
 <section class="tile" id="pairreboot" aria-labelledby="pairreboot-h"><div class="title" aria-hidden="true">symptom</div><h2 id="pairreboot-h">Power mode is not connected after a restart</h2>
 <p><b>Why:</b> Android turns wireless debugging off at a restart.</p><p><b>Fix:</b></p><ol class="steps"><li>Open <code>Settings</code>, then <code>Power mode</code>.</li><li>On Wi-Fi, tap <code>Turn wireless debugging back on</code> under <code>After a restart</code>. Pairing is not needed again.</li><li>Tap <code>Check again</code>.</li><li>On Android 10 and 11, run <code>adb tcpip 5555</code> from a computer again, then allow USB debugging.</li></ol>
 </section>
+<section class="tile" id="journalscan" aria-labelledby="journalscan-h"><div class="title" aria-hidden="true">symptom</div><h2 id="journalscan-h">Netglow closes when you tap Scan now on the journal notification</h2>
+<p><b>Why:</b> Before 2.8, when Netglow was not open, the scan from the notification took longer than Android allows a notification key, so Android closed the app.</p><p><b>Fix:</b></p><ol class="steps"><li>Update Netglow to 2.8 or newer in Google Play.</li><li>Tap <code>Scan now</code> again. The notification shows the new count when the scan ends.</li></ol>
+</section>
 <section class="tile" id="usbprompt" aria-labelledby="usbprompt-h"><div class="title" aria-hidden="true">symptom</div><h2 id="usbprompt-h">Android 10 asks to allow USB debugging</h2>
-<p><b>Why:</b> On Android 10 and 11 Power mode connects through USB debugging. Since 2.7 Netglow asks only after you pick <code>Pair on this phone</code>, not at first start.</p><p><b>Fix:</b></p><ol class="steps"><li>If you want Power mode, tick <code>Always allow</code> and tap <code>Allow</code>. It connects within seconds.</li><li>If you do not, tap cancel. Scans work without it.</li></ol>
+<p><b>Why:</b> On Android 10 and 11 Power mode connects through USB debugging. Since 2.8 Netglow asks only after you pick <code>Pair on this phone</code>, not at first start.</p><p><b>Fix:</b></p><ol class="steps"><li>If you want Power mode, tick <code>Always allow</code> and tap <code>Allow</code>. It connects within seconds.</li><li>If you do not, tap cancel. Scans work without it.</li></ol>
 </section>
 <section class="tile" id="szreboot" aria-labelledby="szreboot-h"><div class="title" aria-hidden="true">symptom</div><h2 id="szreboot-h">Shizuku stopped after a reboot</h2>
 <p><b>Why:</b> Android stops Shizuku on every reboot, and Shizuku needs a start each time.</p><p><b>Fix:</b></p><ol class="steps"><li>Open <code>Settings</code>, then <code>Shizuku mode</code>.</li><li>Tap <code>Open Shizuku</code> and start it again.</li><li>If asked, tap <code>Allow Netglow</code>.</li></ol>
@@ -98,7 +101,7 @@
     <li><a href="https://github.com/Zanoshky/netglow-app/issues">Issues</a></li>
     <li><a href="https://github.com/Zanoshky/netglow-app/blob/main/LICENSE">License</a></li>
   </ul>
-  <p>This guide is for Netglow 2.7. Guide text and images are shared under CC BY 4.0. The Netglow app itself is proprietary. Made by Marko Zanoski.</p>
+  <p>This guide is for Netglow 2.8. Guide text and images are shared under CC BY 4.0. The Netglow app itself is proprietary. Made by Marko Zanoski.</p>
   </div>
 </footer>
 </div>
