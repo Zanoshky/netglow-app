@@ -224,3 +224,42 @@ footer a { display: inline-flex; align-items: center; min-height: 48px; padding:
 .wide { margin-inline: 0; }
 .chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0 0 var(--gap-out); }
 .chips li { border-radius: 999px; padding: 6px 14px; border: 1px solid rgba(0, 180, 255, 0.5); background: rgba(0, 104, 255, 0.14); color: #fff; font: 600 14px var(--mono); }
+
+/* ---------- ported legal and long pages (privacy, terms, whitepaper, what is new) ---------- */
+.doc .plate { border: 1px solid rgba(0, 104, 255, 0.4); border-radius: 12px; background: var(--tile2); margin: 0 0 14px; }
+.doc .meta { color: var(--dim); font-weight: 600; }
+.doc .intro { max-width: 60ch; }
+.doc h3.part { font: 700 1.1rem/1.4 var(--mono); margin-top: 22px; }
+.doc .promises, .doc .rows, .doc .stats, .doc .timeline { list-style: none; padding: 0; margin: 0; }
+.doc .promises li { padding: 12px 18px; font-weight: 600; margin: 0; }
+.doc .promises li + li { border-top: 1px solid rgba(0, 104, 255, 0.3); }
+.doc .perms { padding: 4px 0; }
+.doc .perms .hint { padding: 12px 18px; color: var(--dim); }
+.doc .perm { display: flex; flex-direction: column; gap: 2px; padding: 14px 18px; }
+.doc .perm + .perm, .doc .perms .hint + .perm { border-top: 1px solid rgba(0, 104, 255, 0.3); }
+.doc .perm span { color: var(--dim); }
+.doc .rows { padding: 8px 18px; }
+.doc .rows li { display: flex; align-items: flex-start; gap: 14px; padding: 14px 0; margin: 0; }
+.doc .rows h3 { margin: 0; }
+.doc .rows p { color: var(--dim); margin: 2px 0 0; }
+.doc .ico { width: 40px; height: 40px; border-radius: 10px; background: rgba(0, 104, 255, 0.28); color: #fff; display: grid; place-items: center; flex: none; }
+.doc .ico svg { width: 21px; height: 21px; }
+.doc .log > div { padding: 16px 18px; }
+.doc .log > div + div { border-top: 1px solid rgba(0, 104, 255, 0.3); }
+.doc .log h4 { margin: 0; font-size: 1.05rem; }
+.doc .log p { margin-top: 6px; color: var(--dim); }
+.doc .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(9.5em, 100%), 1fr)); gap: 10px; margin-bottom: 14px; }
+.doc .stats .plate { padding: 14px 16px; margin: 0; }
+.doc .stats .n { font: 700 clamp(1.5rem, 3.4vw, 2rem)/1.1 var(--mono); margin: 0; }
+.doc .stats .n + p { margin: 6px 0 0; color: var(--dim); }
+.doc nav.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.doc nav.toc a { border: 1px solid rgba(0, 104, 255, 0.4); border-radius: 12px; padding: 0 16px; }
+.doc .timeline { position: relative; padding-left: 30px; }
+.doc .timeline::before { content: ""; position: absolute; left: 6px; top: 12px; bottom: 12px; width: 2px; background: rgba(0, 104, 255, 0.45); }
+.doc .timeline > li { position: relative; padding-bottom: 28px; }
+.doc .timeline > li::before { content: ""; position: absolute; left: -30px; top: 0.5em; width: 14px; height: 14px; border-radius: 50%; background: #000; border: 2px solid var(--violet); }
+.doc .timeline > li.latest::before { background: var(--cyan); border-color: var(--cyan); }
+.doc .timeline h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-top: 0; }
+.doc .timeline .meta { font: 500 0.95rem/1.4 var(--sans); }
+.doc .chip { display: inline-block; font: 600 0.75rem/1.3 var(--sans); padding: 3px 10px; border-radius: 999px; background: rgba(0, 104, 255, 0.28); color: #fff; }
+.doc section { margin-bottom: 8px; }
