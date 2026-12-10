@@ -53,7 +53,7 @@
 <p><b>Why:</b> The six digits work only while the <code>Pair device with pairing code</code> box stays open on the phone. The digits change each time. Android refuses them if you type them late. It also refuses them if you type them from an old box.</p><p><b>Fix:</b></p><ol class="steps"><li>Open <code>Settings</code>, then <code>Power mode</code>, then <code>Pair on this phone</code>.</li><li>Tap <code>Open Wireless debugging</code>. Tap <code>Pair device with pairing code</code> again to get fresh digits.</li><li>Type them into the box in Netglow's notification. Do not type them into the page.</li><li>Be on Wi-Fi. If the step <code>On Wi-Fi</code> is not ticked, join a Wi-Fi first.</li></ol>
 </section>
 <section class="tile" id="pairreboot" aria-labelledby="pairreboot-h"><div class="title" aria-hidden="true">symptom</div><h2 id="pairreboot-h">Power mode is not connected after a restart</h2>
-<p><b>Why:</b> Android turns wireless debugging off at a restart.</p><p><b>Fix:</b></p><ol class="steps"><li>Open <code>Settings</code>, then <code>Power mode</code>.</li><li>Be on Wi-Fi. Under <code>After a restart</code>, tap <code>Turn wireless debugging back on</code>. You do not need to pair again.</li><li>Tap <code>Check again</code>.</li><li>On Android 10 and 11, run <code>adb tcpip 5555</code> from a computer again. Then allow USB debugging.</li></ol>
+<p><b>Why:</b> Android turns wireless debugging off at a restart.</p><p><b>Fix:</b></p><ol class="steps"><li>Open <code>Settings</code>, then <code>Power mode</code>.</li><li>Be on a Wi-Fi you scanned before. Under <code>After a restart</code>, tap <code>Turn wireless debugging back on</code>. You do not need to pair again.</li><li>Tap <code>Check again</code>.</li><li>On Android 10 and 11, run <code>adb tcpip 5555</code> from a computer again. Then allow USB debugging.</li></ol>
 </section>
 <section class="tile" id="journalscan" aria-labelledby="journalscan-h"><div class="title" aria-hidden="true">symptom</div><h2 id="journalscan-h">Netglow closes after you tap Scan now on the journal notification</h2>
 <p><b>Why:</b> Before 2.10, the scan from the notification took longer than Android allows a notification key. This happened when Netglow was not open. Then Android closed the app.</p><p><b>Fix:</b></p><ol class="steps"><li>Update Netglow to 2.10 or newer in Google Play.</li><li>Tap <code>Scan now</code> again. The notification shows the new count when the scan ends.</li></ol>
@@ -68,7 +68,7 @@
 <p><b>Why:</b> Android stops Shizuku on every reboot. Shizuku then needs a start each time.</p><p><b>Fix:</b></p><ol class="steps"><li>Open <code>Settings</code>, then <code>Shizuku mode</code>.</li><li>Tap <code>Open Shizuku</code> and start it again.</li><li>If asked, tap <code>Allow Netglow</code>.</li></ol>
 </section>
 <section class="tile" id="szblock" aria-labelledby="szblock-h"><div class="title" aria-hidden="true">symptom</div><h2 id="szblock-h">A Shizuku block is gone after a reboot</h2>
-<p><b>Why:</b> Android drops these blocks on every reboot. Netglow sets them again as soon as Shizuku runs.</p><p><b>Fix:</b></p><ol class="steps"><li>Start Shizuku as above.</li><li>Open <code>Shizuku mode</code>. Look at <code>Blocked with Shizuku</code>. <code>Cut off now</code> means the block holds. <code>Waits for Shizuku</code> or <code>Not held now, open Shizuku</code> means Shizuku is not running yet.</li><li>Tap the app to check its page.</li></ol>
+<p><b>Why:</b> Android drops these blocks on every reboot. Netglow sets them again as soon as Shizuku or Power mode runs. In versions before 2.14, a tap on <code>Scan now</code> could stop this job, and the blocks stayed off until you opened Netglow. 2.14 fixes this.</p><p><b>Fix:</b></p><ol class="steps"><li>Start Shizuku as above.</li><li>Open <code>Shizuku mode</code>. Look at <code>Blocked with Shizuku</code>. <code>Cut off now</code> means the block holds. <code>Waits for Shizuku</code> or <code>Not held now, open Shizuku</code> means Shizuku is not running yet.</li><li>Tap the app to check its page.</li></ol>
 </section>
 <section class="tile" id="needroot" aria-labelledby="needroot-h"><div class="title" aria-hidden="true">symptom</div><h2 id="needroot-h">What devices announce says Needs root</h2>
 <p><b>Why:</b> Shizuku is running, but not as root. This page needs Shizuku or Sui, started as root on a rooted phone. Netglow never asks for root itself.</p><p><b>Fix:</b></p><ol class="steps"><li>Start Shizuku as root from its own app, on a rooted phone. Or use Sui.</li><li>Open <code>Shizuku mode</code> and allow Netglow if asked.</li><li>Open <code>What devices announce</code> again and tap <code>Listen for a minute</code>.</li></ol><p>Without root, the other Shizuku features still work. These are makers, silent devices, IPv6 neighbours, Open doors and app blocks.</p>
@@ -107,7 +107,7 @@
     <li><a href="https://github.com/Zanoshky/netglow-app/issues">Issues</a></li>
     <li><a href="https://github.com/Zanoshky/netglow-app/blob/main/LICENSE">License</a></li>
   </ul>
-  <p>This guide is for Netglow 2.13. CC BY 4.0 covers the guide text and images. The Netglow app is proprietary. Marko Zanoski made it.</p>
+  <p>This guide is for Netglow 2.14. CC BY 4.0 covers the guide text and images. The Netglow app is proprietary. Marko Zanoski made it.</p>
   </div>
 </footer>
 </div>
