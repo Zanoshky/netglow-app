@@ -241,7 +241,7 @@ Devices that answered nothing at all get a card of their own. The card shows the
 <p>On a new network, Android may ask once to allow wireless debugging. Tick <code>Always allow</code>.</p>
 <p><b>Android 10 and 11</b> have no wireless debugging. The steps are <code>Developer options on</code> (with USB debugging), <code>Started from a computer</code>, <code>Allow USB debugging</code> and <code>Connected</code>. After each restart, run <code>adb tcpip 5555</code> from a computer once. Then allow USB debugging once on the phone. Tick <code>Always allow</code>. Netglow asks to allow USB debugging only after you choose this way. It connects within seconds after you allow it.</p>
 <p><b>After a restart</b>, the <code>After a restart</code> part of the page shows <code>Turn wireless debugging back on</code>. This switches wireless debugging on again. It does so only on a Wi-Fi you scanned before. So pairing is not needed again.</p>
-<p>Netglow looks for this connection only after you open the pairing guide or tap <code>Check again</code> on the Power mode page. Before that, it does not look. A command that runs too long is not run a second time.</p>
+<p>Netglow looks for this connection only after you open the pairing guide or tap <code>Check again</code> on the Power mode page. Before that, it does not look. A command that runs too long is not run a second time. A command that was already sent is not sent again after a lost connection. A port that accepts the connection and then stays silent is looked for again.</p>
 <h3>Turn on Shizuku mode</h3>
 <ol class="steps"><li>Shizuku mode needs Pro. Without Pro, the keys on the page open the Pro sheet first.</li><li>Tap <code>Get Shizuku</code> and install it.</li><li>Tap <code>Open Shizuku</code> and start it. Shizuku starts with wireless debugging. It needs no computer.</li><li>Come back and tap <code>Allow Netglow</code>. The page says <code>Shizuku mode is on</code>. Tap <code>Scan now</code> to see the makers.</li></ol>
 <p>Android stops Shizuku on every reboot. It drops the blocks too. Start Shizuku again after a reboot. Netglow then sets the blocks again. The list <code>Blocked with Shizuku</code> shows each app as <code>Cut off now</code>, <code>Not held now, open Shizuku</code> or <code>Waits for Shizuku</code>. Everything stays on your phone.</p>
@@ -282,7 +282,7 @@ Each row has a tick, a ! or a ?. <code>Copy result</code> copies the result to t
 <p>Pro is optional. You never need Pro to scan. Pro is a one time payment on Google Play. It has no subscription and no account. The separate Forensic journal is the only subscription. Pro includes every Pro extra that comes later. Google Play handles only the payment. Your device list never leaves the phone.</p>
 <ul class="dots">
 <li><b>Background watch</b>: It shows a timeline of who joined and left.</li>
-<li><b>Notifications</b>: Netglow shows a note when a new device, a camera or a trust warning appears. A trusted device that shows a new name also gets a note. Its title says that the device has a new name. It goes on the New devices channel. Check that it is still your device. The note has <code>It is mine</code>. Netglow stays quiet at night. In Settings, <code>Notifications</code> also sends a test.</li>
+<li><b>Notifications</b>: Netglow shows a note when a new device, a camera or a trust warning appears. A trusted device that shows a new name also gets a note. Its title says that the device has a new name. It goes on the New devices channel. The device also shows under <code>New</code> on the <code>Devices</code> list with the line <code>It now calls itself</code> and the new name. The device page shows a <code>has a new name</code> notice once. The new name stays until you open the device. It is dropped after 7 days at most if you never look. Check that it is still your device. The note has <code>It is mine</code>. Netglow stays quiet at night. In Settings, <code>Notifications</code> also sends a test.</li>
 <li><b>Who is home</b>: The People page shows when each person was home. It shows this hour by hour, as a heatmap. The heatmap covers today, yesterday and the last 7 days.</li>
 <li><b>Bluetooth nearby</b>: It shows earbuds, watches, tags and trackers around you on a radar. It warns about trackers that move with you.</li>
 <li><b>Cell around you</b> and <b>Radio around you</b>: The first shows the mobile cells your phone hears. The second shows Wi-Fi and Bluetooth on one radar.</li>
@@ -364,7 +364,7 @@ Subscribe again, or tap <code>Restore</code> on the journal page. Then the journ
     <li><a href="https://github.com/Zanoshky/netglow-app/issues">Issues</a></li>
     <li><a href="https://github.com/Zanoshky/netglow-app/blob/main/LICENSE">License</a></li>
   </ul>
-  <p>This guide is for Netglow 2.14. CC BY 4.0 covers the guide text and images. The Netglow app itself is proprietary. Marko Zanoski made it.</p>
+  <p>This guide is for Netglow 2.15. CC BY 4.0 covers the guide text and images. The Netglow app itself is proprietary. Marko Zanoski made it.</p>
   </div>
 </footer>
 </div>
