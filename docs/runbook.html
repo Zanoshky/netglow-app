@@ -79,6 +79,12 @@
 <section class="tile" id="vpn" aria-labelledby="vpn-h"><div class="title" aria-hidden="true">symptom</div><h2 id="vpn-h">A Firewall block does not hold, or another VPN runs</h2>
 <p><b>Why:</b> Android runs one VPN at a time. If another VPN is on, Firewall is off. Its blocks are off too. Apps says "Another VPN may be on" or "Firewall is off".</p><p><b>Fix:</b></p><ol class="steps"><li>Turn off the other VPN.</li><li>Open <code>Tools</code>, then <code>Apps</code>. Tap <code>Open Firewall</code>. Turn Firewall on.</li><li>Check that Apps says <code>Live from Firewall</code>.</li></ol><p>To block apps with no VPN, use <a href="cookbook.html#szblock">Block with Shizuku</a>. It needs Pro and Android 14 and up.</p>
 </section>
+<section class="tile" id="vpnscan" aria-labelledby="vpnscan-h"><div class="title" aria-hidden="true">symptom</div><h2 id="vpnscan-h">A ping answers, but the device may not be on my network</h2>
+<p><b>Why:</b> A VPN can answer for local addresses. Since 2.19, Netglow does not list devices that only the VPN answered for. Ping and trace say when a VPN is on, because a reply for a local address may come from the VPN.</p><p><b>Fix:</b></p><ol class="steps"><li>Turn the VPN off.</li><li>Scan again.</li></ol>
+</section>
+<section class="tile" id="bignet" aria-labelledby="bignet-h"><div class="title" aria-hidden="true">symptom</div><h2 id="bignet-h">Network info says the network is part of a larger network</h2>
+<p><b>Why:</b> Since 2.19, Netglow scans networks up to /22. A larger network is too big to scan in full. Netglow scans the phone's own /24 and the router's /24. Devices in other parts of the network do not show.</p>
+</section>
 <section class="tile" id="pro" aria-labelledby="pro-h"><div class="title" aria-hidden="true">symptom</div><h2 id="pro-h">Pro is not unlocked after paying</h2>
 <p><b>Why:</b> Google Play may still be confirming, or Netglow has not asked Play yet.</p><p><b>Fix:</b></p><ol class="steps"><li>Open <code>Settings</code>, then <code>See what Pro adds</code>.</li><li>Tap <code>Restore purchase</code>.</li><li>Use the same Google account that paid. While Play confirms, a note says "Payment pending". Check that Google Play is reachable and updated.</li></ol><p>Still stuck? <a href="report.html">Report it</a> with the order date.</p>
 </section>
@@ -107,7 +113,7 @@
     <li><a href="https://github.com/Zanoshky/netglow-app/issues">Issues</a></li>
     <li><a href="https://github.com/Zanoshky/netglow-app/blob/main/LICENSE">License</a></li>
   </ul>
-  <p>This guide is for Netglow 2.18. CC BY 4.0 covers the guide text and images. The Netglow app is proprietary. Marko Zanoski made it.</p>
+  <p>This guide is for Netglow 2.19. CC BY 4.0 covers the guide text and images. The Netglow app is proprietary. Marko Zanoski made it.</p>
   </div>
 </footer>
 </div>

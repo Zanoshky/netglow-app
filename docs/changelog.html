@@ -24,12 +24,16 @@
 <div class="eyebrow">~/changelog</div>
 <h1>What's new</h1>
 <div class="underline" aria-hidden="true"></div>
-<p class="lede">Each released version is listed here, newest first. The latest is 2.18 (build 119). It is on Google Play.</p>
+<p class="lede">Each released version is listed here, newest first. The latest is 2.19 (build 120). It is on Google Play.</p>
 <div class="tiles one"><div class="tile doc">
 
 <ol class="timeline">
   <li class="latest">
-    <h2>2.18 <span class="chip">Latest</span><span class="meta">build 119, <time datetime="2026-12-14">2026-12-14</time></span></h2>
+    <h2>2.19 <span class="chip">Latest</span><span class="meta">build 120, <time datetime="2026-12-14">2026-12-14</time></span></h2>
+    <ul><li>Scans now cover networks up to /22. On a larger network Netglow scans the phone's own /24 and the router's /24, and <code>Network info</code> says it is part of a larger network.</li><li>When the phone shell cannot read the neighbour table, Netglow reads the ARP table instead, so makers and MAC addresses still show.</li><li>A VPN that answers for every address no longer fills the list with devices that are not there. Ping and trace say when a VPN is on, because a reply for a local address may come from the VPN.</li><li>Netglow can scan the phone's own hotspot or USB tether when there is no Wi-Fi network.</li><li>Known devices that sleep (Wi-Fi power save) get one more try, so they are missed less.</li><li>Pro background watch starts again by itself after a phone cleaner stops it, and it runs on a metered Wi-Fi too.</li><li>Pairing on Android 17: Android hides the wireless debugging switch from apps. Netglow no longer trusts that reading and connects anyway.</li></ul>
+  </li>
+  <li>
+    <h2>2.18<span class="meta">build 119, <time datetime="2026-12-14">2026-12-14</time></span></h2>
     <ul><li>Animations rest when idle, so the app uses less battery and stays smooth.</li><li>Settings has one <code>More apps</code> row that opens the list on its own page.</li></ul>
   </li>
   <li>
@@ -371,7 +375,7 @@
     <li><a href="https://github.com/Zanoshky/netglow-app/issues">Issues</a></li>
     <li><a href="https://github.com/Zanoshky/netglow-app/blob/main/LICENSE">License</a></li>
   </ul>
-  <p>This guide is for Netglow 2.18. Guide text and images are shared under CC BY 4.0. The Netglow app itself is proprietary. Marko Zanoski made Netglow.</p>
+  <p>This guide is for Netglow 2.19. Guide text and images are shared under CC BY 4.0. The Netglow app itself is proprietary. Marko Zanoski made Netglow.</p>
   </div>
 </footer>
 </div>
