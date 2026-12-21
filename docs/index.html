@@ -3,12 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Netglow</title>
-<meta name="description" content="User guide for Netglow, an Android Wi-Fi scanner. Names stay on your devices. The camera check says what it cannot see.">
+<title>Netglow: Wi-Fi network scanner and camera check for Android</title>
+<meta name="description" content="Netglow scans your Wi-Fi, lists every device on it and runs a hidden camera check. Scans are free, with no account and no ads.">
 <meta name="theme-color" content="#000000">
-<meta property="og:title" content="Netglow">
-<meta property="og:description" content="User guide for Netglow, an Android Wi-Fi scanner. Names stay on your devices. The camera check says what it cannot see.">
-<meta property="og:image" content="img/network.webp">
+<meta property="og:title" content="Netglow: Wi-Fi network scanner and camera check for Android">
+<meta property="og:description" content="Netglow scans your Wi-Fi, lists every device on it and runs a hidden camera check. Scans are free, with no account and no ads.">
+<meta property="og:image" content="https://zanoshky.github.io/netglow-app/img/network.webp">
+<link rel="canonical" href="https://zanoshky.github.io/netglow-app/">
+<meta property="og:url" content="https://zanoshky.github.io/netglow-app/">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Netglow: WiFi Network Scanner",
+  "operatingSystem": "Android 10 or later",
+  "applicationCategory": "UtilitiesApplication",
+  "description": "A Wi-Fi network scanner and hidden camera check for Android. It lists every device on your Wi-Fi. Scans are free. Pro is an optional one-time purchase.",
+  "url": "https://play.google.com/store/apps/details?id=com.zanoshky.netglow",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR",
+    "description": "Free to use. Pro and Insider are optional in-app purchases on Google Play."
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Marko Zanoški",
+    "url": "https://zanoski.com"
+  }
+}</script>
 <link rel="icon" type="image/png" href="img/icon-192.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -27,6 +50,14 @@
     <h1 id="hero-h">netglow</h1>
     <div class="underline" aria-hidden="true"></div>
     <p class="lede">See who is on your Wi-Fi. Give devices names that stay. Run a camera check that tells you what it cannot see. Scans are free and unlimited. There is no account and there are no ads.</p>
+
+    <p>Netglow is a Wi-Fi network scanner and hidden camera check for Android 10 and up. It is for anyone who wants to know what is on their home or work Wi-Fi. It finds every device, lets you name them and checks for cameras you did not expect. Scans are free and unlimited. Pro is an optional one-time payment on Google Play, with no subscription. Your scans and names stay on your phone. There is no account, no ads and no analytics.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.zanoshky.netglow&amp;referrer=utm_source%3Dgithub-guide%26utm_medium%3Ddocs%26utm_campaign%3Dnetglow-2026-11">Get it on Google Play</a></p>    <p class="dim">This is the user guide. Report bugs and ask for features here. The app itself is on Google Play.</p>
+    <div class="actions">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.zanoshky.netglow&amp;referrer=utm_source%3Dgithub-guide%26utm_medium%3Ddocs%26utm_campaign%3Dnetglow-2026-11">Get it on Google Play</a>
+      <a class="btn ghost" href="guide.html">Read the guide</a>
+      <a class="btn ghost" href="cookbook.html">Try a recipe</a>
+    </div>
     <p><strong>New in 2.26:</strong> Fixed a rare crash when you left the app while a sheet was closing.</p>
     <p><strong>New in 2.25:</strong> Every row in Settings now shows its icon. A copied Wi-Fi now says when it is louder than your router and how long it has been around. The watch is one tap away in the journal.</p>
     <p><strong>New in 2.23:</strong> Every warning and choice now opens in a drawer at the bottom of the screen.</p>
@@ -52,12 +83,6 @@
     <p><strong>New in 1.80:</strong> Titles are smaller. They are easier to read.</p>
     <p><strong>New in 1.79:</strong> Network info is calmer. The green ring is gone. Items with nothing to change are plain text in the card. A fix still has its amber box. Long notes on Radio around you now sit in cards. The intro text of Bluetooth, Cell, Doors, Security, Report, Self check, Root and the journal pages is in cards too. Self check ticks sit on a round circle.</p>
     <p><strong>New in 1.77:</strong> Settings is tidier. About and Widgets and tiles have pages of their own. Privacy, Help and About sit at the end. The Security audit shows a Partial coverage block beside the score. The PDF report has a fuller Security audit section.</p>
-    <p class="dim">This is the user guide. Report bugs and ask for features here. The app itself is on Google Play.</p>
-    <div class="actions">
-      <a class="btn" href="https://play.google.com/store/apps/details?id=com.zanoshky.netglow&amp;referrer=utm_source%3Dgithub-guide%26utm_medium%3Ddocs%26utm_campaign%3Dnetglow-2026-11">Get it on Google Play</a>
-      <a class="btn ghost" href="guide.html">Read the guide</a>
-      <a class="btn ghost" href="cookbook.html">Try a recipe</a>
-    </div>
   </div>
   <div class="phone"><img src="img/network.webp" width="540" height="1200" alt="The Netglow Home screen after a scan, in the black look. It shows the name of the Wi-Fi and 18 devices scanned just now. It has Scan and Settings keys. Then come the cards Who is here, Is it safe, Is it fast with 309 Mbps, and Timeline today. The bottom bar shows Home, Devices, Safety and Tools."></div>
 </section>
